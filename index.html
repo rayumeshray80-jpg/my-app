@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A curated library of Android APK downloads." />
+    <title>APKDock — Android apps, thoughtfully collected</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="APKDock home"><span class="brand-mark">↧</span>APK<span>Dock</span></a>
+      <nav aria-label="Primary navigation">
+        <a href="#library">Library</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="header-cta" href="#library">Browse apps <span>↗</span></a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><i></i> Curated Android releases</p>
+          <h1>Your next favorite<br /><em>Android app</em> lives here.</h1>
+          <p class="hero-text">A straightforward collection of useful, privacy-minded apps. Every release includes the details you need before you download.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#library">Explore the library <span>↓</span></a>
+            <a class="text-link" href="#how-it-works">Why APKDock? <span>→</span></a>
+          </div>
+          <div class="hero-stats" aria-label="Library highlights">
+            <div><strong>12</strong><span>handpicked apps</span></div>
+            <div><strong>0</strong><span>tracking SDKs</span></div>
+            <div><strong>100%</strong><span>free to download</span></div>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="phone phone-main"><div class="phone-notch"></div><div class="phone-screen"><span class="screen-label">GOOD MORNING</span><b>Make space<br />for what<br /><em>matters.</em></b><div class="screen-card"><span>Today’s focus</span><strong>Move with intent <small>↗</small></strong></div><div class="screen-dots"><i></i><i></i><i></i></div></div></div>
+          <div class="floating-tag tag-verified">✓ Verified release</div>
+          <div class="floating-tag tag-android">Android 10+</div>
+        </div>
+      </section>
+
+      <section class="trust-bar" aria-label="APK download assurances"><span>Every app is checked before it lands here.</span><span>Signed releases</span><i></i><span>No account needed</span><i></i><span>Clear version history</span></section>
+
+      <section class="library-section" id="library">
+        <div class="section-heading"><div><p class="eyebrow"><i></i> The collection</p><h2>Apps worth<br /><em>keeping.</em></h2></div><p>Small tools with big utility. Browse our latest releases, made to feel at home on your Android device.</p></div>
+        <div class="filters" role="group" aria-label="Filter apps"><button class="filter active" data-filter="all">All apps <span>12</span></button><button class="filter" data-filter="focus">Focus</button><button class="filter" data-filter="tools">Utilities</button><button class="filter" data-filter="media">Media</button></div>
+        <div class="app-grid" id="app-grid">
+          <article class="app-card featured" data-category="focus"><div class="card-top"><div class="app-icon icon-orbit">◒</div><span class="version">v2.4.1</span></div><div class="app-image focus-image"><div class="mini-phone"><span>11:38</span><b>Make room<br />for <em>today.</em></b><div></div></div></div><div class="app-content"><p class="card-kicker">Focus · Updated Aug 2026</p><h3>Orbit</h3><p>Gentle rituals and focused sessions for calmer days.</p><div class="card-footer"><button class="download-button" data-app="Orbit" data-version="2.4.1">Download APK <span>↓</span></button><button class="details-button" data-details="Orbit" aria-label="View Orbit screenshots">↗</button></div></div></article>
+          <article class="app-card" data-category="tools"><div class="card-top"><div class="app-icon icon-shelf">⌘</div><span class="version">v1.8.0</span></div><div class="app-content"><p class="card-kicker">Utilities · Updated Aug 2026</p><h3>Shelf</h3><p>Your saved links, notes, and ideas in one quiet place.</p><div class="screenshots"><div class="shot shelf-shot"><b>Saved</b><span>Read later</span><span>Ideas</span></div><div class="shot shelf-shot alt"><b>12</b><span>things to return to</span></div></div><div class="card-footer"><button class="download-button" data-app="Shelf" data-version="1.8.0">Download APK <span>↓</span></button><button class="details-button" data-details="Shelf" aria-label="View Shelf screenshots">↗</button></div></div></article>
+          <article class="app-card" data-category="media"><div class="card-top"><div class="app-icon icon-wavelength">⌁</div><span class="version">v3.1.2</span></div><div class="app-content"><p class="card-kicker">Media · Updated Jul 2026</p><h3>Wavelength</h3><p>A beautifully simple home for your listening queue.</p><div class="screenshots"><div class="shot wave-shot"><span>NOW PLAYING</span><b>Night<br />drive</b><i></i></div><div class="shot wave-art">◌</div></div><div class="card-footer"><button class="download-button" data-app="Wavelength" data-version="3.1.2">Download APK <span>↓</span></button><button class="details-button" data-details="Wavelength" aria-label="View Wavelength screenshots">↗</button></div></div></article>
+          <article class="app-card compact" data-category="tools"><div class="card-top"><div class="app-icon icon-tally">+</div><span class="version">v1.2.4</span></div><div class="app-content"><p class="card-kicker">Utilities · Updated Jul 2026</p><h3>Tally</h3><p>A pocket-sized tracker for the things that count.</p><div class="card-footer"><button class="download-button" data-app="Tally" data-version="1.2.4">Download APK <span>↓</span></button><button class="details-button" data-details="Tally" aria-label="View Tally screenshots">↗</button></div></div></article>
+        </div>
+        <button class="more-button" id="more-button">Show all apps <span>↓</span></button>
+      </section>
+
+      <section class="how-section" id="how-it-works"><div><p class="eyebrow"><i></i> No surprises</p><h2>Download with<br /><em>confidence.</em></h2></div><div class="steps"><article><span>01</span><h3>Pick an app</h3><p>See the version, release date, screenshots, and what it does at a glance.</p></article><article><span>02</span><h3>Download the APK</h3><p>One click starts your download—no account, app store, or maze of ads.</p></article><article><span>03</span><h3>Install & enjoy</h3><p>Allow installation when Android asks, then open your new app.</p></article></div></section>
+      <section class="newsletter" id="about"><div><p class="eyebrow"><i></i> Stay in the loop</p><h2>Good apps,<br /><em>occasionally.</em></h2></div><form id="newsletter-form"><label for="email">Email address</label><div><input id="email" type="email" placeholder="you@example.com" required /><button type="submit">Get updates <span>→</span></button></div><p id="newsletter-message" aria-live="polite">No spam. Just new releases and thoughtful updates.</p></form></section>
+    </main>
+    <footer><a class="brand" href="#top"><span class="brand-mark">↧</span>APK<span>Dock</span></a><p>© 2026 APKDock. Built for Android.</p><div><a href="#top">Privacy</a><a href="#top">Contact</a></div></footer>
+    <dialog id="app-dialog"><button class="dialog-close" aria-label="Close">×</button><div id="dialog-content"></div></dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
